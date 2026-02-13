@@ -18,7 +18,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/nezhahq/service"
+	"github.com/refactorai/service"
 )
 
 const runAsServiceArg = "RunThisAsService"

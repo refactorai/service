@@ -10,7 +10,7 @@ import (
 	"log"
 	"time"
 
-	"github.com/nezhahq/service"
+	"github.com/refactorai/service"
 )
 
 var logger service.Logger

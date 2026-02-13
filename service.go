@@ -18,7 +18,7 @@
 //	import (
 //		"log"
 //
-//		"github.com/nezhahq/service"
+//		"github.com/refactorai/service"
 //	)
 //
 //	var logger service.Logger
@@ -59,7 +59,7 @@
 //			logger.Error(err)
 //		}
 //	}
-package service // import "github.com/nezhahq/service"
+package service // import "github.com/refactorai/service"
 
 import (
 	"errors"

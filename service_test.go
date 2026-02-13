@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/nezhahq/service"
+	"github.com/refactorai/service"
 )
 
 func TestRunInterrupt(t *testing.T) {

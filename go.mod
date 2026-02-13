@@ -1,9 +1,9 @@
-module github.com/nezhahq/service
+module github.com/refactorai/service
 
 go 1.18
 
 require (
-	github.com/nezhahq/xsyslog v1.0.1
+	github.com/refactorai/xsyslog v0.0.1
 	golang.org/x/sys v0.28.0
 )
 

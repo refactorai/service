@@ -2,7 +2,7 @@ arch:
   - ppc64le
   - amd64
 language: go
-go_import_path: github.com/nezhahq/service
+go_import_path: github.com/refactorai/service
 sudo: required
 
 go:

@@ -8,7 +8,7 @@ package main
 import (
 	"log"
 
-	"github.com/nezhahq/service"
+	"github.com/refactorai/service"
 )
 
 var logger service.Logger

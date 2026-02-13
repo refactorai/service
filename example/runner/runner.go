@@ -14,7 +14,7 @@ import (
 	"os/exec"
 	"path/filepath"
 
-	"github.com/nezhahq/service"
+	"github.com/refactorai/service"
 )
 
 // Config is the runner app config structure.
